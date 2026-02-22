@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string auto_record_hint
+string grant_permission
+string no_bills_today
+string notification_permission_desc
+string notification_permission_title
+string service_label
+string settings
+string statistics
+string today_bills
+style Theme.EBill
+xml notification_listener_service_config

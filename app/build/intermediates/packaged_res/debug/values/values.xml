@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EBill</string>
+    <string name="auto_record_hint">收到支付通知后将自动记录</string>
+    <string name="grant_permission">前往开启</string>
+    <string name="no_bills_today">今日暂无账单</string>
+    <string name="notification_permission_desc">EBill 需要读取微信、支付宝等应用的支付通知，才能自动记录账单。您的数据仅存储在本地，绝不上传。</string>
+    <string name="notification_permission_title">需要通知监听权限</string>
+    <string name="service_label">EBill 账单监听服务</string>
+    <string name="settings">设置</string>
+    <string name="statistics">账单统计</string>
+    <string name="today_bills">今日账单</string>
+    <style name="Theme.EBill" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
